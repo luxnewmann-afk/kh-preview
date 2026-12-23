@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- База URL — плейсхолдер: заменить https://ДОМЕН/ на боевой домен при публикации. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ДОМЕН/</loc></url>
+  <url><loc>https://ДОМЕН/vypadenie/</loc></url>
+  <url><loc>https://ДОМЕН/ceny/</loc></url>
+  <url><loc>https://ДОМЕН/kollaboracii/</loc></url>
+  <url><loc>https://ДОМЕН/anketa/</loc></url>
+  <url><loc>https://ДОМЕН/stati/shablon/</loc></url>
+  <url><loc>https://ДОМЕН/privacy</loc></url>
+</urlset>

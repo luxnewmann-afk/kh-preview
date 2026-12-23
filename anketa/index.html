@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Анкета перед первичной консультацией: врач-трихолог Ольга Кохас</title>
+<meta name="description" content="Анкета перед первичной консультацией у врача-трихолога Ольги Кохас: 11 вопросов о вашей истории, чтобы подготовиться к встрече.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ДОМЕН/anketa/">
+<meta name="theme-color" content="#F0E4D5">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Доктор Кохас">
+<meta property="og:title" content="Анкета перед первичной консультацией: врач-трихолог Ольга Кохас">
+<meta property="og:description" content="Анкета перед первичной консультацией у врача-трихолога Ольги Кохас: 11 вопросов о вашей истории, чтобы подготовиться к встрече.">
+<meta property="og:url" content="https://ДОМЕН/anketa/">
+<meta property="og:image" content="https://ДОМЕН/img/og.jpg">
+<link rel="icon" href="../img/favicon.ico" sizes="any">
+<link rel="icon" href="../img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/brygada-1918-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/ibm-plex-sans-400-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search), d = document.documentElement;
+    d.classList.add('js');
+    d.dataset.tone = q.get('tone') === 'b' ? 'b' : 'a';
+    if (q.has('review')) d.classList.add('review');
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<header class="site-header" data-header>
+  <nav class="wrap nav" aria-label="Основная навигация">
+    <a class="brand" href="../" aria-label="Доктор Кохас, на главную">
+      <span class="brandmark" aria-hidden="true"><i></i></span>
+      <span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span>
+    </a>
+    <div class="navlinks" id="navlinks" data-menu>
+      <a href="../#problems">С&nbsp;чем приходят</a>
+      <a href="../#signal">Тест</a>
+      <a href="../#doctor">О враче</a>
+      <a href="../#lab">Лаборатория</a>
+      <a href="../ceny/">Цены</a>
+      <a href="../stati/shablon/">Статьи</a>
+      <a class="navlinks__tel" href="tel:+79851164003">+7 985 116-40-03</a>
+    </div>
+    <a class="nav__tel" href="tel:+79851164003">+7 985 116-40-03</a>
+    <a href="../#contact" class="btn btn--sm nav__cta"><span class="cta-long">Записаться на&nbsp;приём</span><span class="cta-short">Записаться</span></a>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navlinks" data-menu-toggle><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="main" class="wrap page">
+  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Анкета</span></nav>
+  <h1 class="page__h1">Анкета перед первичной <em>консультацией</em></h1>
+  <p class="page__lead">Первый шаг вы уже сделали. Мне важна ваша история: ответы помогут подготовиться к&nbsp;встрече, и&nbsp;на&nbsp;приёме останется больше времени на&nbsp;главное.</p>
+  <p class="anketa__note">Обязательны только имя, телефон и&nbsp;первый вопрос. На&nbsp;остальные отвечайте, как вам удобно: чего не&nbsp;знаете, обсудим на&nbsp;приёме.</p>
+
+  <!-- Анкета. Отправка тем же механизмом, что форма записи на главной: адрес приёмника — data-endpoint (пока пуст). -->
+  <form class="form anketa" data-anketa-form data-endpoint="" method="post" novalidate aria-labelledby="h-anketa">
+    <h2 class="form__t" id="h-anketa">Ваша история</h2>
+    <div class="form__fields">
+        <label class="field"><span>Как к&nbsp;вам обращаться</span><input name="name" autocomplete="name" required maxlength="80"></label>
+        <label class="field"><span>Телефон, который вы оставили при записи</span><input name="contact" autocomplete="tel" inputmode="tel" required maxlength="80" placeholder="+7 …"></label>
+        <label class="field"><span><b class="anketa__n">1.</b> Что вас беспокоит? Опишите своими словами</span><textarea name="complaint" rows="3" maxlength="2000" required></textarea></label>
+        <fieldset><legend><b class="anketa__n">2.</b> Как давно это началось?</legend><div class="opts-line"><label><input type="radio" name="since" value="Меньше 3 месяцев">Меньше 3 месяцев</label><label><input type="radio" name="since" value="От 3 до 6 месяцев">От 3 до 6 месяцев</label><label><input type="radio" name="since" value="От полугода до года">От полугода до года</label><label><input type="radio" name="since" value="Больше года">Больше года</label></div></fieldset>
+        <label class="field"><span><b class="anketa__n">3.</b> Что предшествовало: болезнь, стресс, роды, диета, смена ухода, лекарства?</span><textarea name="before" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">4.</b> Есть ли похожие проблемы с&nbsp;волосами у&nbsp;родственников?</span><textarea name="heredity" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">5.</b> Хронические заболевания, в&nbsp;том числе щитовидной железы, ЖКТ, кожи</span><textarea name="chronic" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">6.</b> Какие лекарства, витамины и&nbsp;БАДы принимаете сейчас или принимали за&nbsp;последний год?</span><textarea name="medicines" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">7.</b> Какие анализы сдавали за&nbsp;последние полгода? Результаты можно взять с&nbsp;собой на&nbsp;приём</span><textarea name="tests" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">8.</b> Уход и&nbsp;окрашивание: чем моете голову, как часто красите волосы, делаете укладки, завивку</span><textarea name="care" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">9.</b> Стресс и&nbsp;сон: было&nbsp;ли напряжённое время, сколько часов спите</span><textarea name="stress" rows="3" maxlength="2000"></textarea></label>
+        <label class="field"><span><b class="anketa__n">10.</b> Для женщин: беременность, роды, кормление грудью, менопауза, гормональная контрацепция</span><textarea name="women" rows="3" maxlength="2000"></textarea><small>Если не&nbsp;относится к&nbsp;вам, оставьте пустым</small></label>
+        <label class="field"><span><b class="anketa__n">11.</b> Чего вы ждёте от&nbsp;консультации и&nbsp;лечения?</span><textarea name="expect" rows="3" maxlength="2000"></textarea></label>
+        <label class="hp" aria-hidden="true">Сайт<input name="website" tabindex="-1" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" name="consent" value="да" required><span>Согласен(на) на&nbsp;обработку персональных данных по&nbsp;<a href="../privacy.html">политике</a></span></label>
+        <label class="check"><input type="checkbox" name="health" value="да" required><span>Согласен(на) на&nbsp;обработку сведений о&nbsp;состоянии здоровья из&nbsp;этой анкеты для подготовки к&nbsp;приёму (ст.&nbsp;10 Федерального закона №&nbsp;152-ФЗ)</span></label>
+        <button class="btn btn--block" type="submit">Отправить</button>
+    </div>
+    <div class="form__status" data-status hidden tabindex="-1">
+      <h3 data-status-t></h3>
+      <p data-status-p></p>
+      <span class="form__status-actions"><a class="btn" href="tel:+79851164003" data-status-call>Позвонить</a><button class="text-link" type="button" data-again>Вернуться к&nbsp;анкете</button></span>
+    </div>
+  </form>
+
+  <p class="disclaimer">Анкета не&nbsp;заменяет осмотр и&nbsp;не&nbsp;является диагностикой. Имеются противопоказания. Необходима консультация специалиста.</p>
+</main>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__main">
+    <a href="../" class="brand"><span class="brandmark" aria-hidden="true"><i></i></span><span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span></a>
+    <nav class="footer__nav" aria-label="Разделы">
+      <a href="../vypadenie/">Выпадение волос</a><a href="../ceny/">Цены</a><a href="../stati/shablon/">Статьи</a><a href="../kollaboracii/">Коллаборации</a><a href="../#contact">Запись</a>
+    </nav>
+    <p>Москва, Малая Дмитровка, 8, стр.&nbsp;1<br><a href="tel:+79851164003">+7 985 116-40-03</a></p>
+  </div>
+  <div class="wrap footer__legal">
+    <span data-needs="юрлицо, ИНН, ОГРН">Юрлицо, ИНН, ОГРН: <span class="ph">{{реквизиты}}</span></span>
+    <span data-needs="номер лицензии, дата, кем выдана, ссылка на реестр">Лицензия на&nbsp;медицинскую деятельность: <span class="ph">{{номер, дата, кем выдана}}</span> · реестр Росздравнадзора: <span class="ph">{{ссылка на&nbsp;реестр}}</span></span>
+    <span data-needs="текст политики от юриста"><a href="../privacy.html">Политика обработки персональных данных</a></span>
+    <span>Имеются противопоказания. Необходима консультация специалиста.</span>
+  </div>
+</footer>
+<div class="toast" role="status" data-toast hidden></div>
+<script src="../inner.js" defer></script>
+</body>
+</html>
