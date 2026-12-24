@@ -7,7 +7,7 @@
 <meta name="description" content="Шаблон статьи: анатомия и физиология волоса, почему волосы выпадают в течение дня и когда стоит обратиться к трихологу.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://ДОМЕН/stati/shablon/">
-<meta name="theme-color" content="#F0E4D5">
+<meta name="theme-color" content="#EEE8E0">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Доктор Кохас">
@@ -15,56 +15,60 @@
 <meta property="og:description" content="Шаблон статьи: анатомия и физиология волоса, почему волосы выпадают в течение дня и когда стоит обратиться к трихологу.">
 <meta property="og:url" content="https://ДОМЕН/stati/shablon/">
 <meta property="og:image" content="https://ДОМЕН/img/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Откуда растут волосы","url":"https://ДОМЕН/stati/shablon/","image":"https://ДОМЕН/img/og.jpg","author":{"@type":"Physician","name":"Ольга Алексеевна Кохас","url":"https://ДОМЕН/#doctor"},"publisher":{"@type":"MedicalClinic","name":"Доктор Кохас"}}
+</script>
 <link rel="icon" href="../../img/favicon.ico" sizes="any">
 <link rel="icon" href="../../img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="../../fonts/brygada-1918-400-normal.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="../../fonts/ibm-plex-sans-400-normal.woff2" crossorigin>
+<link rel="preload" href="../../fonts/onest-cyr-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../fonts/onest-cyr-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../inner.css">
 <script>
   (function () {
-    var q = new URLSearchParams(location.search), d = document.documentElement;
+    var d = document.documentElement;
     d.classList.add('js');
-    d.dataset.tone = q.get('tone') === 'b' ? 'b' : 'a';
-    if (q.has('review')) d.classList.add('review');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('calm');
   })();
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Откуда растут волосы","url":"https://ДОМЕН/stati/shablon/","image":"https://ДОМЕН/img/og.jpg","author":{"@type":"Physician","name":"Ольга Алексеевна Кохас","url":"https://ДОМЕН/#doctor"},"publisher":{"@type":"MedicalClinic","name":"Доктор Кохас"}}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 
 <header class="site-header" data-header>
-  <nav class="wrap nav" aria-label="Основная навигация">
-    <a class="brand" href="../../" aria-label="Доктор Кохас, на главную">
-      <span class="brandmark" aria-hidden="true"><i></i></span>
-      <span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span>
-    </a>
+  <nav class="nav" aria-label="Основная навигация">
+    <a class="brand" href="../../" aria-label="Доктор Кохас, на главную">Доктор Кохас</a>
     <div class="navlinks" id="navlinks" data-menu>
       <a href="../../#problems">С&nbsp;чем приходят</a>
       <a href="../../#signal">Тест</a>
       <a href="../../#doctor">О враче</a>
       <a href="../../#lab">Лаборатория</a>
       <a href="../../ceny/">Цены</a>
-      <a href="../../stati/shablon/">Статьи</a>
+      <a href="../../stati/shablon/" aria-current="page">Статьи</a>
       <a class="navlinks__tel" href="tel:+79851164003">+7 985 116-40-03</a>
     </div>
     <a class="nav__tel" href="tel:+79851164003">+7 985 116-40-03</a>
-    <a href="../../#contact" class="btn btn--sm nav__cta"><span class="cta-long">Записаться на&nbsp;приём</span><span class="cta-short">Записаться</span></a>
+    <a href="../../#contact" class="btn btn--sm nav__cta">Записаться на&nbsp;приём</a>
     <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navlinks" data-menu-toggle><span></span><span></span></button>
   </nav>
 </header>
 
-<main id="main" class="wrap page">
-  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="../../">Главная</a><span aria-hidden="true">/</span><span>Статьи</span><span aria-hidden="true">/</span><span>Трихология</span></nav>
-  <h1 class="page__h1">Откуда растут волосы</h1>
-  <p class="art-meta"><span>Автор: <a href="../../#doctor">Ольга Алексеевна Кохас</a>, врач-трихолог</span><span>Опубликовано: <span class="ph" data-needs="дата публикации">{{дата}}</span></span><span>Чтение: <span class="ph">{{минут}}</span></span></p>
-  <p class="draft" data-needs="текст статьи после медицинской редактуры">Шаблон статьи. Текст ниже&nbsp;— выдержки без правок из&nbsp;статьи «Откуда растут волосы» из&nbsp;архива старого сайта клиники. Перед публикацией его перепишет редакция, проверит врач и&nbsp;добавит источники.</p>
+<main id="main">
+<section class="phead phead--media" aria-labelledby="h1">
+  <div class="phead__card">
+    <div class="phead__text">
+      <nav class="crumbs" aria-label="Навигационная цепочка"><a href="../../">Главная</a><span aria-hidden="true">/</span><span>Статьи</span><span aria-hidden="true">/</span><span>Трихология</span></nav>
+      <h1 class="phead__h1" id="h1">Откуда растут волосы</h1>
+      <p class="art-meta"><span>Автор: <a href="../../#doctor">Ольга Алексеевна Кохас</a>, врач-трихолог</span><span>Опубликовано: <span class="ph" data-needs="дата публикации">{{дата}}</span></span><span>Чтение: <span class="ph">{{минут}}</span></span></p>
+      <div class="phead__cta"><p class="draft" data-needs="текст статьи после медицинской редактуры">Шаблон статьи. Текст ниже&nbsp;— выдержки без правок из&nbsp;статьи «Откуда растут волосы» из&nbsp;архива старого сайта клиники. Перед публикацией его перепишет редакция, проверит врач и&nbsp;добавит источники.</p></div>
+    </div>
+    <figure class="phead__media"><img src="../../img/lab-row-800.webp" srcset="../../img/lab-row-800.webp 800w, ../../img/lab-row-1400.webp 1400w" sizes="(min-width: 1000px) 40vw, 100vw" width="1400" height="933" alt="Флаконы с&nbsp;основами разных оттенков на&nbsp;столе лаборатории" fetchpriority="high"><figcaption>Лаборатория клиники</figcaption></figure>
+  </div>
+</section>
 
-  <figure class="page__fig"><img src="../../img/lab-row-800.webp" srcset="../../img/lab-row-800.webp 800w, ../../img/lab-row-1400.webp 1400w" sizes="(min-width: 800px) 760px, 100vw" width="1400" height="933" alt="Флаконы с&nbsp;основами разных оттенков на&nbsp;столе лаборатории" fetchpriority="high"><figcaption class="cap">Лаборатория клиники</figcaption></figure>
-  <div class="page__grid">
+<div class="pbody wrap">
+  <div class="pbody__grid">
     <article class="prose">
       <h2 id="anatomiya">Анатомия волоса</h2>
       <p>Анатомически волос делится на&nbsp;стержень (ствол) и&nbsp;корень. Стержень&nbsp;— это видимая часть волоса, выступающая над поверхностью кожи. Корень волоса располагается в&nbsp;дерме и&nbsp;окружён корневым влагалищем, вместе с&nbsp;которым он называется волосяным фолликулом.</p>
@@ -76,7 +80,7 @@
       <p>Если вы заметили, что количество выпадающих в&nbsp;течение дня волос резко увеличилось, это следует расценивать, как тревожный сигнал и&nbsp;важный повод для обращения к&nbsp;специалисту.</p>
 
       <section class="sources" aria-labelledby="h-src" data-needs="источники">
-        <h2 id="h-src" class="cap">Источники</h2>
+        <h2 id="h-src">Источники</h2>
         <ol>
           <li><span class="ph">{{источник: автор, название, журнал, год, ссылка}}</span></li>
           <li><span class="ph">{{источник}}</span></li>
@@ -84,12 +88,11 @@
       </section>
 
       <p class="disclaimer">Информация в&nbsp;статье не&nbsp;заменяет консультацию врача. Имеются противопоказания. Необходима консультация специалиста.</p>
-      <div class="page__cta"><a class="btn" href="../../#contact">Записаться на&nbsp;приём</a><a class="btn btn--line" href="../../#signal">Пройти тест: четыре вопроса</a></div>
+      <div class="phead__cta"><a class="btn" href="../../#contact">Записаться на&nbsp;приём</a><a class="btn btn--ghost" href="../../#signal">Пройти тест: четыре вопроса</a></div>
     </article>
-
-    <aside class="page__side">
+    <aside class="pbody__side pbody__side--first">
       <nav class="toc" aria-label="Содержание">
-        <p class="cap">Содержание</p>
+        <p class="pcard__label">( содержание )</p>
         <ol>
           <li><a href="#anatomiya">Анатомия волоса</a></li>
           <li><a href="#fiziologiya">Физиология волоса</a></li>
@@ -98,39 +101,51 @@
       </nav>
     </aside>
   </div>
+</div>
 
-  <section class="related" aria-labelledby="h-rel">
-    <h2 id="h-rel">Связанные статьи</h2>
-    <ul class="articles__list" data-needs="связанные статьи">
-      <li class="post"><a href="../../vypadenie/"><span class="post__rub">Трихология</span><span class="post__t">Выпадение волос</span><span class="post__meta">Страница о&nbsp;проблеме</span><span class="post__go">Открыть</span></a></li>
-      <li class="post"><span class="post__rub">Уход за&nbsp;волосами</span><span class="post__t"><span class="ph">{{заголовок статьи}}</span></span><span class="post__meta"><span class="ph">{{дата}}</span> · Ольга Алексеевна Кохас</span></li>
-      <li class="post post--psy" data-zone="psy"><span class="post__rub">Психосоматика</span><span class="post__t"><span class="ph">{{заголовок статьи}}</span></span><span class="post__meta"><span class="ph">{{дата}}</span> · Ольга Алексеевна Кохас</span></li>
-    </ul>
-  </section>
+<section class="related wrap" aria-labelledby="h-rel">
+  <div class="related__head">
+    <h2 class="h2" id="h-rel">Связанные <em>статьи</em></h2>
+  </div>
+  <ul class="posts" data-needs="связанные статьи">
+    <li class="post post--clay"><a href="../../vypadenie/"><span class="post__rub">( трихология )</span><span class="post__t">Выпадение волос</span><span class="post__go"><span class="post__meta">Страница о&nbsp;проблеме</span><span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></span></a></li>
+    <li class="post post--sage"><span class="post__rub">( уход за&nbsp;волосами )</span><span class="post__t"><span class="ph">{{заголовок статьи}}</span></span><span class="post__meta"><span class="ph">{{дата}}</span> · Ольга Алексеевна Кохас</span></li>
+    <li class="post post--mist" data-zone="psy"><span class="post__rub">( психосоматика )</span><span class="post__t"><span class="ph">{{заголовок статьи}}</span></span><span class="post__meta"><span class="ph">{{дата}}</span> · Ольга Алексеевна Кохас</span></li>
+  </ul>
+</section>
 
-  <section class="cta-band" aria-labelledby="h-cta">
-    <h2 id="h-cta">Начнём с&nbsp;<em>разговора.</em></h2>
-    <p>Первичный приём 5&nbsp;000&nbsp;₽, 1&nbsp;час. Менеджер клиники отвечает с&nbsp;9:00 до&nbsp;21:00 и&nbsp;поможет выбрать время.</p>
-    <div class="page__cta"><a class="btn btn--light" href="../../#contact">Оставить заявку</a><a class="btn btn--line" href="tel:+79851164003">+7 985 116-40-03</a></div>
-  </section>
+<section class="cta" aria-labelledby="h-cta">
+  <div class="cta__card">
+    <h2 class="h2" id="h-cta">Начнём с&nbsp;<em>разговора</em></h2>
+    <div>
+      <p class="cta__lead">Первичный приём 5&nbsp;000&nbsp;₽, 1&nbsp;час. Менеджер клиники отвечает с&nbsp;9:00 до&nbsp;21:00 и&nbsp;поможет выбрать время.</p>
+      <div class="phead__cta"><a class="btn btn--light" href="../../#contact">Записаться на&nbsp;приём</a><a class="btn btn--ghost-light" href="tel:+79851164003">+7 985 116-40-03</a></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="footer">
-  <div class="wrap footer__main">
-    <a href="../../" class="brand"><span class="brandmark" aria-hidden="true"><i></i></span><span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span></a>
+  <div class="footer__card">
     <nav class="footer__nav" aria-label="Разделы">
       <a href="../../vypadenie/">Выпадение волос</a><a href="../../ceny/">Цены</a><a href="../../stati/shablon/">Статьи</a><a href="../../kollaboracii/">Коллаборации</a><a href="../../#contact">Запись</a>
     </nav>
-    <p>Москва, Малая Дмитровка, 8, стр.&nbsp;1<br><a href="tel:+79851164003">+7 985 116-40-03</a></p>
-  </div>
-  <div class="wrap footer__legal">
-    <span data-needs="юрлицо, ИНН, ОГРН">Юрлицо, ИНН, ОГРН: <span class="ph">{{реквизиты}}</span></span>
-    <span data-needs="номер лицензии, дата, кем выдана, ссылка на реестр">Лицензия на&nbsp;медицинскую деятельность: <span class="ph">{{номер, дата, кем выдана}}</span> · реестр Росздравнадзора: <span class="ph">{{ссылка на&nbsp;реестр}}</span></span>
-    <span data-needs="текст политики от юриста"><a href="../../privacy.html">Политика обработки персональных данных</a></span>
-    <span>Имеются противопоказания. Необходима консультация специалиста.</span>
+    <p class="wordmark" aria-hidden="true">Доктор Кохас</p>
+    <div class="footer__row">
+      <p>Москва, Малая Дмитровка, 8, стр.&nbsp;1 · <a href="tel:+79851164003">+7 985 116-40-03</a></p>
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+    </div>
+    <div class="footer__legal">
+      <span data-needs="юрлицо, ИНН, ОГРН">Юрлицо, ИНН, ОГРН: <span class="ph">{{реквизиты}}</span></span>
+      <span data-needs="номер лицензии, дата, кем выдана, ссылка на реестр">Лицензия на&nbsp;медицинскую деятельность: <span class="ph">{{номер, дата, кем выдана}}</span> · реестр Росздравнадзора: <span class="ph">{{ссылка}}</span></span>
+      <a href="../../privacy.html">Политика обработки персональных данных</a>
+    </div>
   </div>
 </footer>
+
+<div class="dock" data-dock><a class="btn" href="../../#contact">Записаться на&nbsp;приём</a></div>
 <div class="toast" role="status" data-toast hidden></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></symbol></svg>
 <script src="../../inner.js" defer></script>
 </body>
 </html>

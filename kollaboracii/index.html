@@ -7,7 +7,7 @@
 <meta name="description" content="Контрактная линейка Revave, созданная при участии врача-трихолога Ольги Кохас, и собственная линейка «Доктор Кохас» в разработке.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://ДОМЕН/kollaboracii/">
-<meta name="theme-color" content="#F0E4D5">
+<meta name="theme-color" content="#EEE8E0">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Доктор Кохас">
@@ -15,18 +15,19 @@
 <meta property="og:description" content="Контрактная линейка Revave, созданная при участии врача-трихолога Ольги Кохас, и собственная линейка «Доктор Кохас» в разработке.">
 <meta property="og:url" content="https://ДОМЕН/kollaboracii/">
 <meta property="og:image" content="https://ДОМЕН/img/og.jpg">
+
 <link rel="icon" href="../img/favicon.ico" sizes="any">
 <link rel="icon" href="../img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="preload" as="font" type="font/woff2" href="../fonts/brygada-1918-400-normal.woff2" crossorigin>
-<link rel="preload" as="font" type="font/woff2" href="../fonts/ibm-plex-sans-400-normal.woff2" crossorigin>
+<link rel="preload" href="../fonts/onest-cyr-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/onest-cyr-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../inner.css">
 <script>
   (function () {
-    var q = new URLSearchParams(location.search), d = document.documentElement;
+    var d = document.documentElement;
     d.classList.add('js');
-    d.dataset.tone = q.get('tone') === 'b' ? 'b' : 'a';
-    if (q.has('review')) d.classList.add('review');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('calm');
   })();
 </script>
 </head>
@@ -34,11 +35,8 @@
 <a class="skip" href="#main">К содержанию</a>
 
 <header class="site-header" data-header>
-  <nav class="wrap nav" aria-label="Основная навигация">
-    <a class="brand" href="../" aria-label="Доктор Кохас, на главную">
-      <span class="brandmark" aria-hidden="true"><i></i></span>
-      <span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span>
-    </a>
+  <nav class="nav" aria-label="Основная навигация">
+    <a class="brand" href="../" aria-label="Доктор Кохас, на главную">Доктор Кохас</a>
     <div class="navlinks" id="navlinks" data-menu>
       <a href="../#problems">С&nbsp;чем приходят</a>
       <a href="../#signal">Тест</a>
@@ -49,61 +47,75 @@
       <a class="navlinks__tel" href="tel:+79851164003">+7 985 116-40-03</a>
     </div>
     <a class="nav__tel" href="tel:+79851164003">+7 985 116-40-03</a>
-    <a href="../#contact" class="btn btn--sm nav__cta"><span class="cta-long">Записаться на&nbsp;приём</span><span class="cta-short">Записаться</span></a>
+    <a href="../#contact" class="btn btn--sm nav__cta">Записаться на&nbsp;приём</a>
     <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="navlinks" data-menu-toggle><span></span><span></span></button>
   </nav>
 </header>
 
-<main id="main" class="wrap page">
-  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Коллаборации</span></nav>
-  <h1 class="page__h1">Коллаборации и&nbsp;<em>контрактные линейки</em></h1>
-  <p class="page__lead">Средства, к&nbsp;созданию которых я&nbsp;причастна. Они не&nbsp;заменяют лечение: состав курса подбираю на&nbsp;приёме, после диагностики.</p>
+<main id="main">
+<section class="phead" aria-labelledby="h1">
+  <div class="phead__card">
+    <div class="phead__text">
+      <nav class="crumbs" aria-label="Навигационная цепочка"><a href="../">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Коллаборации</span></nav>
+      <h1 class="phead__h1" id="h1">Коллаборации и&nbsp;<em>контрактные линейки</em></h1>
+      <p class="phead__lead">Средства, к&nbsp;созданию которых я&nbsp;причастна. Они не&nbsp;заменяют лечение: состав курса подбираю на&nbsp;приёме, после диагностики.</p>
+    </div>
+  </div>
+</section>
 
+<div class="pbody wrap">
   <div class="collabs">
-    <section class="collab prose" aria-labelledby="h-revave">
+    <section class="collab collab--clay" aria-labelledby="h-revave">
       <span class="collab__tag">Доступна</span>
       <h2 id="h-revave">Revave</h2>
       <p>Контрактная линейка, созданная при моём участии.</p>
       <p class="rows__hint">Где купить: <span class="ph" data-needs="ссылка на Revave">{{ссылка на&nbsp;Revave}}</span></p>
     </section>
-    <section class="collab prose" aria-labelledby="h-own">
+    <section class="collab collab--sage" aria-labelledby="h-own">
       <span class="collab__tag">В&nbsp;разработке</span>
       <h2 id="h-own">«Доктор Кохас»</h2>
       <p>Моя собственная линейка. Сейчас она в&nbsp;разработке, ссылка на&nbsp;покупку появится здесь позже.</p>
     </section>
-    <section class="collab prose" aria-labelledby="h-shop">
+    <section class="collab collab--mist" aria-labelledby="h-shop">
       <span class="collab__tag">Скоро</span>
       <h2 id="h-shop">Магазин</h2>
       <p>Раздел готовится: здесь появятся препараты и&nbsp;гаджеты для ухода за&nbsp;волосами и&nbsp;кожей головы.</p>
     </section>
   </div>
-
   <p class="disclaimer">Имеются противопоказания. Необходима консультация специалиста.</p>
+</div>
 
-  <section class="cta-band" aria-labelledby="h-cta">
-    <h2 id="h-cta">Начнём с&nbsp;<em>разговора.</em></h2>
-    <p>Первичный приём 5&nbsp;000&nbsp;₽, 1&nbsp;час. Менеджер клиники отвечает с&nbsp;9:00 до&nbsp;21:00 и&nbsp;поможет выбрать время.</p>
-    <div class="page__cta"><a class="btn btn--light" href="../#contact">Оставить заявку</a><a class="btn btn--line" href="tel:+79851164003">+7 985 116-40-03</a></div>
-  </section>
-</main>
+<section class="cta" aria-labelledby="h-cta">
+  <div class="cta__card">
+    <h2 class="h2" id="h-cta">Начнём с&nbsp;<em>разговора</em></h2>
+    <div>
+      <p class="cta__lead">Первичный приём 5&nbsp;000&nbsp;₽, 1&nbsp;час. Менеджер клиники отвечает с&nbsp;9:00 до&nbsp;21:00 и&nbsp;поможет выбрать время.</p>
+      <div class="phead__cta"><a class="btn btn--light" href="../#contact">Оставить заявку</a><a class="btn btn--ghost-light" href="tel:+79851164003">+7 985 116-40-03</a></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="footer">
-  <div class="wrap footer__main">
-    <a href="../" class="brand"><span class="brandmark" aria-hidden="true"><i></i></span><span class="brandcopy"><strong>Доктор Кохас</strong><span>Трихология и&nbsp;кожа головы</span></span></a>
+  <div class="footer__card">
     <nav class="footer__nav" aria-label="Разделы">
       <a href="../vypadenie/">Выпадение волос</a><a href="../ceny/">Цены</a><a href="../stati/shablon/">Статьи</a><a href="../kollaboracii/">Коллаборации</a><a href="../#contact">Запись</a>
     </nav>
-    <p>Москва, Малая Дмитровка, 8, стр.&nbsp;1<br><a href="tel:+79851164003">+7 985 116-40-03</a></p>
-  </div>
-  <div class="wrap footer__legal">
-    <span data-needs="юрлицо, ИНН, ОГРН">Юрлицо, ИНН, ОГРН: <span class="ph">{{реквизиты}}</span></span>
-    <span data-needs="номер лицензии, дата, кем выдана, ссылка на реестр">Лицензия на&nbsp;медицинскую деятельность: <span class="ph">{{номер, дата, кем выдана}}</span> · реестр Росздравнадзора: <span class="ph">{{ссылка на&nbsp;реестр}}</span></span>
-    <span data-needs="текст политики от юриста"><a href="../privacy.html">Политика обработки персональных данных</a></span>
-    <span>Имеются противопоказания. Необходима консультация специалиста.</span>
+    <p class="wordmark" aria-hidden="true">Доктор Кохас</p>
+    <div class="footer__row">
+      <p>Москва, Малая Дмитровка, 8, стр.&nbsp;1 · <a href="tel:+79851164003">+7 985 116-40-03</a></p>
+      <p>Имеются противопоказания. Необходима консультация специалиста.</p>
+    </div>
+    <div class="footer__legal">
+      <span data-needs="юрлицо, ИНН, ОГРН">Юрлицо, ИНН, ОГРН: <span class="ph">{{реквизиты}}</span></span>
+      <span data-needs="номер лицензии, дата, кем выдана, ссылка на реестр">Лицензия на&nbsp;медицинскую деятельность: <span class="ph">{{номер, дата, кем выдана}}</span> · реестр Росздравнадзора: <span class="ph">{{ссылка}}</span></span>
+      <a href="../privacy.html">Политика обработки персональных данных</a>
+    </div>
   </div>
 </footer>
+
 <div class="toast" role="status" data-toast hidden></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></symbol></svg>
 <script src="../inner.js" defer></script>
 </body>
 </html>

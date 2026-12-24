@@ -10,6 +10,14 @@
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); toggle.focus(); } });
   const toast = $('[data-toast]');
   const say = (t) => { toast.textContent = t; toast.hidden = false; clearTimeout(say.t); say.t = setTimeout(() => (toast.hidden = true), 2600); };
+  // липкая запись на телефоне: появляется, когда шапка страницы ушла вверх, прячется у финального блока записи
+  const dock = $('[data-dock]'), top = $('.phead'), end = $('.cta');
+  if (dock && top && 'IntersectionObserver' in window) {
+    let past = false, atEnd = false;
+    const sync = () => dock.classList.toggle('is-on', past && !atEnd);
+    new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe(top);
+    if (end) new IntersectionObserver(([e]) => { atEnd = e.isIntersecting; sync(); }, { rootMargin: '0px 0px -15% 0px' }).observe(end);
+  }
   // номера WhatsApp / Telegram / MAX ещё не получены
   document.querySelectorAll('[data-msg]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); say(`${a.dataset.msg}: номер появится после согласования. Пока можно позвонить: +7 985 116-40-03`); }));
 
